@@ -1,0 +1,16 @@
+.tab-header{
+    display: inline-block;
+    min-width : 200px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: center;
+    line-height:50px;
+    cursor: pointer;
+    border-radius: 10px;
+
+}
+.tab-body{
+    border:1px solid grey;
+    min-height: 200px;
+    padding: 100px
+}
