@@ -9,6 +9,7 @@ import CustomButtonDemo from "./components/CustomButtonDemo";
 import TabDemo from "./components/tab/TabDemo";
 import TodoListWithReducer from "./components/reducer/TodoListWithReducer";
 import TodoReducerWithContext from "./components/context/TodoReducerWithContext";
+import FilterableProductTable from "./components/product/FilterableProductTable";
 
 export default function Home() {
   //  let profile1 = {
@@ -38,7 +39,8 @@ export default function Home() {
       {/* <CustomButtonDemo /> */}
       {/* <TabDemo /> */}
       {/* <TodoListWithReducer /> */}
-      <TodoReducerWithContext />
+      {/* <TodoReducerWithContext /> */}
+      <FilterableProductTable />
     </div>
   );
 }

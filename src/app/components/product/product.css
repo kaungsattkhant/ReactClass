@@ -1,0 +1,8 @@
+.product-name {
+    min-width: 200px;
+    display:inline-block;
+}
+.product-price {
+    min-width: 200px;
+    display:inline-block;
+}
