@@ -5,21 +5,38 @@ import "./product.css";
 function SearchBar({ onFilterChange }) {
   const [searchText, setSearchText] = useState("");
   const [inStock, setInStock] = useState(false);
+  const trigerFilterChange = ({ searchText, inStock }) => {
+    onFilterChange({ searchText, inStock });
+  };
   const filterChange = (e) => {
-    setSearchText(e.target.value);
     onFilterChange({
-      searchText,
+      searchText: e.target.value,
       inStock,
     });
+    setSearchText(e.target.value);
   };
+
   const inStockChange = (e) => {
     // console.log('Before InStock',inStock);
-    setInStock(e.target.checked);
     // console.log("After InStock", inStock);
+    const checked=e.target.checked;
+    setInStock(checked);
     onFilterChange({
       searchText,
-      inStock,
+      inStock: checked,
     });
+    console.log("In Stock", checked);
+
+    // const checked = e.target.checked;
+
+    // setInStock(checked);
+
+    // onFilterChange({
+    //   searchText,
+    //   inStock: checked,
+    // });
+
+    // console.log("In Stock:", checked);
   };
   return (
     <div>
@@ -51,8 +68,6 @@ export function ProductTable({ products }) {
   );
 }
 export function ProductCategoryRow({ title, products }) {
-  console.log("Title ", title);
-  console.log("Products ", products);
   return (
     <div>
       <h4>{title} </h4>
